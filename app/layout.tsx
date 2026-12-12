@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import "./globals.css";
 import "./premium.css";
 import "./home-services.css";
@@ -127,6 +128,18 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="nl">
+      <head>
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=AW-18630120382"
+          strategy="beforeInteractive"
+        />
+        <Script id="google-tag-config" strategy="beforeInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'AW-18630120382');`}
+        </Script>
+      </head>
       <body>
         <SiteHeader />
         <script
