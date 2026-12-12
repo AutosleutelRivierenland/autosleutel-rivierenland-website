@@ -24,6 +24,7 @@ import "./local-areas.css";
 import "./brand-pricing.css";
 import "./premium-site-chrome.css";
 import MobileMenu from "./mobile-menu";
+import PhoneConversionTracking from "./phone-conversion-tracking";
 import ServicePhotoOverrides from "./service-photo-overrides";
 import ScrollReveal from "./scroll-reveal";
 import { SiteHeader, SiteFooter } from "./site-chrome";
@@ -151,6 +152,7 @@ gtag('config', 'AW-18630120382');`}
           dangerouslySetInnerHTML={{ __html: JSON.stringify(businessSchema) }}
         />
         <MobileMenu />
+        <PhoneConversionTracking />
         <ServicePhotoOverrides />
         <ScrollReveal />
         {children}
