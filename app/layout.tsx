@@ -113,9 +113,10 @@ const businessSchema = {
     "Den Bosch",
   ],
   priceRange: "€€",
-  description: "Autosleutelservice uitsluitend op afspraak. Bel of WhatsApp vooraf; bezoekadres Latensteinse Rondweg 2-109, Tiel.",
+  description: "Autosleutelservice uitsluitend op afspraak. Maandag t/m donderdag 09:00–21:00, vrijdag uitsluitend telefonisch bereikbaar, zaterdag en zondag 09:00–21:00. Bel of WhatsApp vooraf; bezoekadres Latensteinse Rondweg 2-109, Tiel.",
   openingHoursSpecification: [
-    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Saturday", "Sunday"], opens: "09:00", closes: "21:00" },
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday"], opens: "09:00", closes: "21:00" },
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Saturday", "Sunday"], opens: "09:00", closes: "21:00" },
   ],
   sameAs: [
     "https://www.tiktok.com/@autosleutel_rivierenland",
