@@ -115,8 +115,7 @@ const businessSchema = {
   priceRange: "€€",
   description: "Autosleutelservice uitsluitend op afspraak. Bel of WhatsApp vooraf; bezoekadres Latensteinse Rondweg 2-109, Tiel.",
   openingHoursSpecification: [
-    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday"], opens: "12:00", closes: "20:00" },
-    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Tuesday", "Wednesday", "Thursday", "Saturday"], opens: "10:00", closes: "20:00" },
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Saturday", "Sunday"], opens: "09:00", closes: "21:00" },
   ],
   sameAs: [
     "https://www.tiktok.com/@autosleutel_rivierenland",
