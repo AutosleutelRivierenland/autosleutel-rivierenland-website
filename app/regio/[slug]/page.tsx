@@ -439,7 +439,7 @@ export default async function RegionPage({
           <div className="tiel-cta-actions">
             <a className="btn primary" href={tel}><span className="btn-icon"><PhoneIcon /></span><span>Bel direct</span><b>06 48 65 92 79</b></a>
             <a className="btn hero-secondary" href={whatsapp} target="_blank" rel="noreferrer"><span className="btn-icon whatsapp-icon"><WhatsAppIcon /></span><span>WhatsApp</span><b>Stuur een bericht →</b></a>
-            <small>maandag 12:00–20:00 · di–do 10:00–20:00 · vrijdag gesloten · zaterdag 10:00–20:00 · zondag gesloten</small>
+            <small>ma–do 09:00–21:00 · vrijdag alleen telefonisch bereikbaar · za–zo 09:00–21:00</small>
           </div>
         </div>
       </section>
