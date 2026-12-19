@@ -169,3 +169,19 @@ footer{background:#10233a;color:#fff;padding:50px 0 20px}.footer-grid{display:gr
     line-height:1.2!important;
   }
 }
+
+
+/* Google Maps route block in the existing contact section */
+.contact-map-section{margin-top:58px}
+.contact-map-heading{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:22px}
+.contact-map-heading>div{max-width:650px}
+.contact-map-heading h2{font-size:clamp(30px,3.4vw,43px);line-height:1.08;letter-spacing:-.045em;margin:0;color:#fff}
+.contact-map-heading h2 em{font-style:normal;color:var(--champagne-light,#d8bd91)}
+.contact-map-heading p{margin:12px 0 0;max-width:600px;color:#bcc9d2;font-size:13px;line-height:1.7}
+.contact-map-button{flex:none;text-decoration:none}
+.contact-map-frame{height:360px;overflow:hidden;border:1px solid rgba(255,255,255,.18);border-radius:8px;background:#142b40}
+.contact-map-frame iframe{display:block;width:100%;height:100%;border:0}
+.contact-map-address{margin:12px 0 0!important;color:#c5d0d8!important;font-size:11px!important}
+.contact-map-address strong{color:#fff}
+.contact-map-address span{color:#e1cba9}
+@media(max-width:760px){.contact-map-section{margin-top:42px}.contact-map-heading{align-items:stretch;flex-direction:column;gap:18px}.contact-map-button{width:100%}.contact-map-frame{height:290px}}
